@@ -13,7 +13,7 @@ implement.
 | Test | iOS | Android | State |
 | --- | --- | --- | --- |
 | Implicit Association Test | [iat-ios](https://github.com/Open-Tests-Project/iat-ios) | [iat-android](https://github.com/Open-Tests-Project/iat-android) | iOS: an app, with tests of your own and an editor. Android: a first app with the three tests that come with it, in development and not on Google Play yet |
-| Trail Making Test | [tmt-ios](https://github.com/Open-Tests-Project/tmt-ios) | [tmt-android](https://github.com/Open-Tests-Project/tmt-android) | iOS: an app, in development. Android: the core, without screens yet |
+| Trail Making Test | [tmt-ios](https://github.com/Open-Tests-Project/tmt-ios) | [tmt-android](https://github.com/Open-Tests-Project/tmt-android) | iOS: an app, in development. Android: a first app, in development, tried on an emulator only and not on Google Play |
 
 ## What makes a test the same test everywhere
 
